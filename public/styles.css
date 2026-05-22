@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: linear-gradient(120deg, #17152f, #2e1153); color: #fff; margin: 0; }
+.container { max-width: 1000px; margin: 24px auto; padding: 16px; }
+.card { background: rgba(255,255,255,0.1); border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+button,.btn,select { border: 0; border-radius: 10px; padding: 10px 14px; background: #ff66aa; color: #fff; text-decoration: none; margin-right: 8px; }
+.profile { display: flex; gap: 16px; align-items: center; }
+#avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.hidden { display: none; }
+.muted { opacity: 0.8; }
+li { margin: 6px 0; }

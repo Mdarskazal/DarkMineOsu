@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>osu! community hub</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>osu! Community Hub</h1>
+    <p class="muted">Профиль создается только после двух авторизаций: osu! + Discord.</p>
+    <div id="authBox" class="card"></div>
+    <div id="dashboard" class="hidden">
+      <div class="card profile">
+        <img id="avatar" alt="avatar" />
+        <div>
+          <h2 id="username"></h2>
+          <p id="summary"></p>
+          <label>Источник аватара:
+            <select id="avatarSource">
+              <option value="osu">osu!</option>
+              <option value="discord">Discord</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="grid">
+        <canvas id="statsChart"></canvas>
+        <canvas id="topPpChart"></canvas>
+      </div>
+      <div class="card">
+        <h3>Top 10 plays</h3>
+        <ol id="topPlays"></ol>
+      </div>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
