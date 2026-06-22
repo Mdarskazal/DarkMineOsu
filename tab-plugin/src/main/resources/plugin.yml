@@ -1,0 +1,5 @@
+name: DarkMineTab
+version: 1.0.0
+main: ru.darkmine.tab.TabPlugin
+api-version: 1.19
+author: DarkMine

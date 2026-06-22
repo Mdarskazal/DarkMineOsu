@@ -1,0 +1,13 @@
+name: DarkMineAuth
+version: 1.0.0
+main: ru.darkmine.auth.AuthPlugin
+api-version: 1.19
+author: DarkMine
+commands:
+  signup:
+    description: Register server account
+  signin:
+    description: Sign in to server account
+permissions:
+  darkmine.auth.bypass:
+    default: op

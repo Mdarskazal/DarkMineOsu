@@ -1,0 +1,5 @@
+name: DarkMineActivity
+version: 1.0.0
+main: ru.darkmine.activity.ActivityPlugin
+api-version: 1.19
+author: DarkMine

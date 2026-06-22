@@ -1,0 +1,7 @@
+endpoints:
+  join: "https://example.com/api/minecraft/join"
+  flush: "https://example.com/api/minecraft/activity"
+http:
+  timeout-ms: 5000
+  secret: "change-me"
+flush-interval-seconds: 60
