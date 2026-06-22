@@ -1,0 +1,6 @@
+endpoints:
+  signup: "https://example.com/api/auth/signup"
+  signin: "https://example.com/api/auth/signin"
+http:
+  timeout-ms: 5000
+  secret: "change-me"

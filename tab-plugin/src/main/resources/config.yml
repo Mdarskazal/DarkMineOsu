@@ -1,0 +1,6 @@
+endpoints:
+  top: "https://example.com/api/leaderboard/top?limit=3"
+http:
+  timeout-ms: 5000
+  secret: "change-me"
+refresh-interval-seconds: 60
